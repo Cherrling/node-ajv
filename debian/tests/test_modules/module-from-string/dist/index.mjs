@@ -4,7 +4,7 @@ import { nanoid } from "nanoid";
 import { dirname, resolve, isAbsolute, sep } from "path";
 import { pathToFileURL, fileURLToPath, URL } from "url";
 import { transform, transformSync } from "esbuild";
-import { nanoid as nanoid$1 } from "nanoid/async";
+import { nanoid as nanoid$1 } from "nanoid";
 const isInESModuleScope = () => {
   try {
     return module === void 0;

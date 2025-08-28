@@ -6,7 +6,7 @@ const nanoid = require("nanoid");
 const path = require("path");
 const url = require("url");
 const esbuild = require("esbuild");
-const async = require("nanoid/async");
+const nnid = nanoid.nanoid;
 const _interopDefaultLegacy = (e) => e && typeof e === "object" && "default" in e ? e : { default: e };
 const vm__default = /* @__PURE__ */ _interopDefaultLegacy(vm);
 const isInESModuleScope = () => {
@@ -194,7 +194,7 @@ Enable '--experimental-vm-modules' CLI option or replace it with dynamic 'import
     }));
   }
   const {
-    filename = `${await async.nanoid()}.js`,
+    filename = `${nnid()}.js`,
     dirname = getCallerDirname(),
     globals = {},
     useCurrentGlobal = false

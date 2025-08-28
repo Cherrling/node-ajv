@@ -1,3 +1,11 @@
+node-ajv (8.12.0~ds+~2.1.1-5) unstable; urgency=medium
+
+  * Team upload
+  * Declare compliance with policy 4.7.0
+  * Fix test dependencies with recent nanoid (Closes: #1077444)
+
+ -- Yadd <yadd@debian.org>  Mon, 29 Jul 2024 14:56:44 +0400
+
 node-ajv (8.12.0~ds+~2.1.1-4) unstable; urgency=medium
 
   * Team upload

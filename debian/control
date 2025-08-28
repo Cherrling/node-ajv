@@ -20,7 +20,7 @@ Build-Depends: debhelper-compat (= 13)
  , node-uri-js
  , node-typescript
  , ts-node <!nocheck>
-Standards-Version: 4.6.2
+Standards-Version: 4.7.0
 Vcs-Browser: https://salsa.debian.org/js-team/node-ajv
 Vcs-Git: https://salsa.debian.org/js-team/node-ajv.git
 Homepage: https://github.com/epoberezkin/ajv
